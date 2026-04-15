@@ -3,7 +3,7 @@ import React, { useEffect, useState } from 'react'
 import { NavLink } from 'react-router-dom'
 
 //Quản lý tất cả sản phẩm của giao diện home (Cùng api với home)
-const ProductManagement = () => {
+const ProductAddNew = () => {
   const [arrProduct, setArrayProduct] = useState([]);
 
   //Call api product get all
@@ -74,4 +74,4 @@ const ProductManagement = () => {
   )
 }
 
-export default ProductManagement
+export default ProductAddNew

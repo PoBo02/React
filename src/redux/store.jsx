@@ -4,7 +4,7 @@ import { imgCarReducer } from './reducers/imgCarReducer';
 import { numberPeopleReducer } from './reducers/numberPeopleReducer';
 import { phoneDetailReducers } from './reducers/phoneDetailReducers';
 import  BTGioHangReducer  from './reducers/BTGioHangReducers';
-import BTSucXacReducer from './reducers/BTSucXacReducer'
+// import BTSucXacReducer from './reducers/BTSucXacReducer'
 /*
     reducer: là hàm trả về state, khi state thay đổi thì component nào follow từ state sẽ tự động chạy lại (render lại). Hàm này sẽ được kích hoạt khi ứng dụng khởi tạo và mỗi lần gửi dữ liệu lên
 */
@@ -29,7 +29,7 @@ export const store = configureStore({
         phoneDetailReducer: phoneDetailReducers,
 
         BTGioHangReducer,
-        BTSucXacReducer: BTSucXacReducer//ob literal,
+        // BTSucXacReducer: BTSucXacReducer//ob literal,
         
 
 

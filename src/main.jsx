@@ -37,6 +37,7 @@ import TinderCloneRedux from './pages/reduxDemo/TinderCloneRedux'
 import LiftingStateUpDemo from './pages/LiftingStateUpDemo/LiftingStateUpDemo'
 import BTXemChiTietRedux from './pages/reduxDemo/BTXemChiTietRedux/BTXemChiTietRedux'
 import BaitapGioHangRedux from './pages/reduxDemo/BaiTapGioHangRedux/BaitapGioHangRedux'
+import PageNotFound from './pages/PageNotFound'
 
 createRoot(document.getElementById('root')).render(
 
@@ -65,10 +66,9 @@ createRoot(document.getElementById('root')).render(
                     <Route path='lifting-stateup' element={<LiftingStateUpDemo />}></Route>
                     <Route path='bt-xem-chi-tiet-redux' element={<BTXemChiTietRedux />}></Route>
                     <Route path='bt-gio-hang-redux' element={<BaitapGioHangRedux/>}></Route>
-                    <Route path='*' element={<Navigate to={'/'} />}></Route>
+                    {/* <Route path='*' element={<Navigate to={'/'} />}></Route> */}
                 </Route>
-            </Routes>
-            <Routes>
+           
                 <Route path='admin' element={<AdminTemplate />}>
                     <Route index element={<AdminDashBoard />}></Route>
                     <Route path='users' element={<UserManagement />}></Route>
@@ -77,6 +77,8 @@ createRoot(document.getElementById('root')).render(
                     <Route path='products/edit/:id' element={<EditProduct />}></Route>
                     <Route path='product/:id?' element={<ProductAddNewEdit />}></Route>
                 </Route>
+
+                <Route path='*' element ={<PageNotFound/>}></Route>
             </Routes>
         </Provider>
     </BrowserRouter>
